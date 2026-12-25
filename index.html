@@ -1,0 +1,201 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Open Analysis is an independent international digital magazine exploring the world through journalism, research and informed perspectives.">
+  <title>Open Analysis — Independent International Media</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, 'Times New Roman', serif;
+      color: #171717;
+      background: #fff;
+    }
+    a { color: inherit; text-decoration: none; }
+    .top {
+      border-bottom: 1px solid #ddd;
+      padding: 12px 5%;
+      font: 11px Arial, sans-serif;
+      letter-spacing: 2px;
+      color: #666;
+    }
+    header {
+      padding: 28px 5%;
+      border-bottom: 3px solid #171717;
+    }
+    .logo {
+      font-size: clamp(30px, 5vw, 48px);
+      font-weight: bold;
+      letter-spacing: -2px;
+    }
+    .tagline {
+      font: 11px Arial, sans-serif;
+      letter-spacing: 3px;
+      margin-top: 8px;
+      color: #777;
+    }
+    nav {
+      padding: 16px 5%;
+      border-bottom: 1px solid #ddd;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 24px;
+      font: 12px Arial, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    nav a:hover { color: #a77b37; }
+    main { max-width: 1200px; margin: auto; padding: 50px 5%; }
+    .eyebrow {
+      font: 11px Arial, sans-serif;
+      text-transform: uppercase;
+      letter-spacing: 3px;
+      color: #99743c;
+    }
+    h1 {
+      font-size: clamp(42px, 7vw, 76px);
+      line-height: 1.05;
+      letter-spacing: -2px;
+      max-width: 850px;
+      margin: 25px 0;
+    }
+    .intro {
+      font-size: 21px;
+      line-height: 1.7;
+      color: #555;
+      max-width: 750px;
+    }
+    .rule { border: 0; border-top: 1px solid #ddd; margin: 55px 0; }
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 30px;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 35px;
+    }
+    .category {
+      border-top: 2px solid #171717;
+      padding-top: 16px;
+    }
+    .category h3 { font-size: 23px; margin: 12px 0; }
+    .category p {
+      font: 14px/1.7 Arial, sans-serif;
+      color: #666;
+    }
+    footer {
+      background: #171717;
+      color: #fff;
+      padding: 45px 5%;
+      font: 12px/2 Arial, sans-serif;
+    }
+    footer p { color: #aaa; }
+  </style>
+</head>
+<body>
+
+  <div class="top">INDEPENDENT THINKING. INFORMED PERSPECTIVES.</div>
+
+  <header>
+    <div class="logo">OPEN ANALYSIS</div>
+    <div class="tagline">INDEPENDENT INTERNATIONAL DIGITAL MAGAZINE</div>
+  </header>
+
+  <nav>
+    <a href="/">Home</a>
+    <a href="#world">World</a>
+    <a href="#economy">Economy</a>
+    <a href="#science">Science & Technology</a>
+    <a href="#society">Society</a>
+    <a href="#culture">Culture</a>
+    <a href="#research">Research</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <main>
+    <div class="eyebrow">Independent International Media</div>
+
+    <h1>A deeper understanding of the world.</h1>
+
+    <p class="intro">
+      Open Analysis is an independent international digital
+      magazine bringing together journalism, research,
+      expert knowledge and diverse perspectives.
+    </p>
+
+    <hr class="rule">
+
+    <h2 class="section-title">Explore Our Perspectives</h2>
+
+    <div class="grid">
+      <div class="category" id="world">
+        <div class="eyebrow">01 / Global Affairs</div>
+        <h3>World & Politics</h3>
+        <p>International relations, global developments
+        and the forces shaping our world.</p>
+      </div>
+
+      <div class="category" id="economy">
+        <div class="eyebrow">02 / Markets</div>
+        <h3>Economy & Business</h3>
+        <p>Economic transformations, business,
+        finance and emerging markets.</p>
+      </div>
+
+      <div class="category" id="science">
+        <div class="eyebrow">03 / Innovation</div>
+        <h3>Science & Technology</h3>
+        <p>Scientific discoveries, artificial intelligence
+        and technological progress.</p>
+      </div>
+
+      <div class="category" id="society">
+        <div class="eyebrow">04 / Human Perspectives</div>
+        <h3>Society & Psychology</h3>
+        <p>Human behaviour, social change,
+        education and contemporary life.</p>
+      </div>
+
+      <div class="category" id="culture">
+        <div class="eyebrow">05 / Ideas</div>
+        <h3>Culture & Ideas</h3>
+        <p>Culture, philosophy, literature,
+        art and intellectual movements.</p>
+      </div>
+
+      <div class="category" id="research">
+        <div class="eyebrow">06 / Knowledge</div>
+        <h3>Research & Analysis</h3>
+        <p>Independent research, expert analysis
+        and evidence-based perspectives.</p>
+      </div>
+    </div>
+
+    <hr class="rule">
+
+    <section id="about">
+      <div class="eyebrow">About Open Analysis</div>
+      <h2 class="section-title">Independent voices. Shared knowledge.</h2>
+      <p class="intro">
+        We welcome independent journalists, researchers,
+        scientists, analysts and authors from around the world.
+        Our purpose is to encourage informed discussion,
+        independent thinking and a deeper understanding
+        of complex issues.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <strong>OPEN ANALYSIS</strong>
+    <p>Independent International Digital Magazine</p>
+    <p>Independent thinking. Informed perspectives.</p>
+    <p>© 2026 Open Analysis. All rights reserved.</p>
+  </footer>
+
+</body>
+</html>
