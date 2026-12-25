@@ -102,3 +102,15 @@ The live Cloudflare deployment was not verified as part of this repository inspe
 OPEN ANALYSIS has the foundations of a serious independent publication: a clear international scope, a growing body of substantive work and public standards that acknowledge the limits of the existing archive. Its next stage should be defined by traceability, verification and accountability—not by publication volume alone.
 
 The most important improvement is straightforward: readers must be able to see exactly why the journal believes a consequential claim, where the evidence comes from, who is responsible for the article and how an error can be challenged.
+
+
+## 8. Additional archive signals identified after the initial sample
+
+A targeted comparison of six people-profile pages found two same-subject pairs that require editorial reconciliation:
+
+- `people/mariana-mazzucato-common-good-economy.html` and `research/mariana-mazzucato.html` both profile Mariana Mazzucato’s work on public value, innovation and the entrepreneurial state.
+- `people/ruha-benjamin-technology-inequality.html` and `people/ruha-benjamin.html` both examine Ruha Benjamin’s scholarship on technology, inequality and social imagination.
+
+These may have different intended formats, but the archive should not make readers navigate overlapping profiles without a clear reason. The next review should compare their central arguments, unique reporting, sources and search intent, then either merge them into one stronger article or make the distinction explicit and cross-link them.
+
+The same targeted check also found bylines that combine individual-style names with “Editorial Desk”. This is ambiguous under the publication’s own authorship policy. Each such byline must be matched to a real contributor who accepts responsibility for the article; otherwise it should be changed to OPEN ANALYSIS Editorial Desk. No conclusion about a person’s identity should be inferred from a pen name alone.
