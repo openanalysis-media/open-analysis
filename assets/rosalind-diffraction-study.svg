@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 930" role="img" aria-labelledby="title desc">
+<title id="title">Diffraction study</title><desc id="desc">An original abstract visual inspired by the geometry of X-ray diffraction, with fine luminous lines, measured circles and a central diamond pattern.</desc>
+<defs>
+ <radialGradient id="bg"><stop offset="0" stop-color="#35404a"/><stop offset=".58" stop-color="#18232c"/><stop offset="1" stop-color="#10171d"/></radialGradient>
+ <radialGradient id="glow"><stop offset="0" stop-color="#e6d7b8" stop-opacity=".9"/><stop offset=".18" stop-color="#b8a27b" stop-opacity=".35"/><stop offset="1" stop-color="#b8a27b" stop-opacity="0"/></radialGradient>
+ <pattern id="grain" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".55" fill="#fff" opacity=".12"/></pattern>
+ <filter id="blur"><feGaussianBlur stdDeviation="20"/></filter>
+</defs>
+<rect width="1200" height="930" fill="url(#bg)"/>
+<circle cx="600" cy="465" r="360" fill="url(#glow)" filter="url(#blur)" opacity=".8"/>
+<g fill="none" stroke="#d8c9a8" stroke-opacity=".34" stroke-width="1">
+ <circle cx="600" cy="465" r="110"/><circle cx="600" cy="465" r="180"/><circle cx="600" cy="465" r="260"/><circle cx="600" cy="465" r="340"/>
+ <path d="M70 465H1130M600 55V875M180 135L1020 795M180 795L1020 135"/>
+</g>
+<g stroke="#d9c9a7" stroke-width="2" stroke-opacity=".72" fill="none">
+ <path d="M600 92L973 465 600 838 227 465Z"/>
+ <path d="M600 185L880 465 600 745 320 465Z"/>
+ <path d="M600 265L800 465 600 665 400 465Z"/>
+ <path d="M600 92L600 838M227 465H973"/>
+</g>
+<g fill="#eadfc9">
+ <circle cx="600" cy="92" r="4"/><circle cx="973" cy="465" r="4"/><circle cx="600" cy="838" r="4"/><circle cx="227" cy="465" r="4"/>
+ <circle cx="600" cy="185" r="3"/><circle cx="880" cy="465" r="3"/><circle cx="600" cy="745" r="3"/><circle cx="320" cy="465" r="3"/>
+ <circle cx="600" cy="465" r="6"/>
+</g>
+<g fill="#c7a77b" opacity=".8">
+ <circle cx="600" cy="285" r="5"/><circle cx="780" cy="465" r="5"/><circle cx="600" cy="645" r="5"/><circle cx="420" cy="465" r="5"/>
+ <circle cx="468" cy="333" r="3"/><circle cx="732" cy="333" r="3"/><circle cx="732" cy="597" r="3"/><circle cx="468" cy="597" r="3"/>
+</g>
+<rect width="1200" height="930" fill="url(#grain)"/>
+<g fill="#e9e0d0" font-family="Arial,sans-serif" letter-spacing="5">
+ <text x="66" y="75" font-size="13">OPEN ANALYSIS / VISUAL STUDY 01</text>
+ <text x="66" y="865" font-size="12" opacity=".72">STRUCTURE / EVIDENCE / INTERPRETATION</text>
+ <text x="1130" y="865" font-size="12" text-anchor="end" opacity=".72">2026</text>
+</g>
+</svg>
